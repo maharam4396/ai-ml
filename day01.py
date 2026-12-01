@@ -18,10 +18,10 @@ print(type(ids))
 print(type(instance))
 #2
 cleaned = name.strip()
-print(cleaned)
 cleaned = cleaned.lower()
-print(cleaned)
-print(cleaned.split(":"))
+parts = cleaned.split(":")
+bucket_name = parts[-1]
+print(bucket_name)
 #3
 total_price = sum(prices)
 print(total_price)
@@ -30,14 +30,12 @@ print(avg_price)
 highest_price = max(prices)
 print(highest_price)
 #4
-add_instance = instance["region"] = "eu-central-1"
-print(add_instance)
-remove_instance = instance["tags"].remove("batch")
+instance["region"] = "eu-central-1"
+instance["tags"].remove("batch")
+print(instance)
 #5
-add_tags = instance ["tags"] = ["dev","test","prod"]
-
 for index, tag in enumerate(instance["tags"]):
-    print(index, tag)
+    print(f"{index}: {tag}")
 
 #6
 unique_ids = []
