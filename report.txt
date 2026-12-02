@@ -1,0 +1,4 @@
+i-0abc (t3.micro) in eu-central-1
+i-0def (t3.micro) in eu-central-1
+i-0jkl (t2.micro) in eu-central-1
+i-0mno (t3.micro) in eu-central-1

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "i-0abc",
+    "type": "t3.micro",
+    "region": "eu-central-1",
+    "running": true
+  },
+  {
+    "id": "i-0def",
+    "type": "t3.micro",
+    "region": "eu-central-1",
+    "running": true
+  },
+  {
+    "id": "i-0jkl",
+    "type": "t2.micro",
+    "region": "eu-central-1",
+    "running": false
+  },
+  {
+    "id": "i-0mno",
+    "type": "t3.micro",
+    "region": "eu-central-1",
+    "running": false
+  }
+]
